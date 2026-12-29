@@ -15,7 +15,7 @@ I also fix bugs in open source robotics software. Someone reports a can floating
 <img src="assets/tag_python.svg" height="28" alt="Python">
 </p>
 
-<img src="assets/fixes.gif" width="100%" alt="Six bugs before and after the fix: a wide lens that did not bend, a program that would not close, a can left hanging in mid-air, an alarm that rang 50 times, swapped red and blue, and a crash on exit">
+<img src="assets/bugs.gif" width="100%" alt="Six bugs before and after the fix: a wide lens that did not bend, a program that would not close, a can left hanging in mid-air, an alarm that rang 50 times, swapped red and blue, and a crash on exit">
 
 <sub>I recreated these scenes to show each bug. They aren't recordings from Gazebo.</sub>
 

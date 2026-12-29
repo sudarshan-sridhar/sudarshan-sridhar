@@ -10,7 +10,7 @@ I'm doing my master's at the University of Michigan-Dearborn, where I'm also a r
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h_bugs_dark.svg"><img src="assets/h_bugs_light.svg" height="32" alt="Bugs I fixed"></picture></h3>
 
-This fall I started fixing bugs in Gazebo, ROS 2 and a few other robotics projects.
+This fall I started fixing bugs in Gazebo, ROS 2 and Newton, the physics engine for robots.
 
 Say a robot is holding a can and you delete the robot. In one of Gazebo's physics engines, the can just stayed there in the air. [Now it falls](https://github.com/gazebosim/gz-physics/pull/1201). Left is before, right is after. I redrew it in MuJoCo so it's easy to see.
 
@@ -19,7 +19,7 @@ Say a robot is holding a can and you delete the robot. In one of Gazebo's physic
 These are merged too:
 
 - Wide lenses bend the picture, and Gazebo's newer graphics engine was just ignoring that. Still the biggest one I've done. [gz-rendering](https://github.com/gazebosim/gz-rendering/pull/1471)
-- Two robots loaded from separate files went straight through each other. [newton](https://github.com/newton-physics/newton/pull/5542)
+- Two robots loaded from separate files went straight through each other in Newton. [newton](https://github.com/newton-physics/newton/pull/5542)
 - A ROS 2 program wouldn't close. If you hit Ctrl+C before the simulated clock had started, it hung forever. [rclcpp](https://github.com/ros2/rclcpp/pull/3500)
 - A timer could go off once for every clock update if it fell behind. In my test that was 50 times instead of once. [rclpy](https://github.com/ros2/rclpy/pull/1800)
 - You'd ask a Gazebo camera for BGR images and it would send RGB anyway, so red and blue came out swapped. [gz-sensors](https://github.com/gazebosim/gz-sensors/pull/717)

@@ -1,24 +1,24 @@
 <h1><picture><source media="(prefers-color-scheme: dark)" srcset="assets/name_dark.svg"><img src="assets/name_light.svg" height="58" alt="Sudarshan Sridhar"></picture></h1>
 
-I'm doing my master's at the University of Michigan-Dearborn, where I'm also a research assistant. In January I start at Bosch. I like robots, so most of what's on here is robots.
+I'm doing my master's at the University of Michigan-Dearborn, where I'm also a research assistant. In January I start at Bosch. Most of what's on here is robots.
 
 <img src="assets/marker.webp" width="100%" alt="A small robot arm on a table holds out a red marker, and I take it from the gripper">
 
-<sub>That's my hand. The arm is <a href="https://github.com/sudarshan-sridhar/Phantom-Claw">Phantom Claw</a>, which Aditi Dharmadhikari and I built at Hack The Nest in November. Six AI characters share it, and each of them moves it differently.</sub>
+<sub>That's me taking the marker. The arm is <a href="https://github.com/sudarshan-sridhar/Phantom-Claw">Phantom Claw</a>. I built it with <a href="https://github.com/Aditi1900">@Aditi1900</a> in November. Six AI characters share it, and each one moves it differently.</sub>
 
 <br>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h_bugs_dark.svg"><img src="assets/h_bugs_light.svg" height="32" alt="Bugs I fixed"></picture></h3>
 
-This fall I started fixing bugs in Gazebo, ROS 2 and Newton, the physics engine for robots.
+This fall I started fixing bugs in Gazebo, ROS 2 and Newton.
 
-Say a robot is holding a can and you delete the robot. In one of Gazebo's physics engines, the can just stayed there in the air. [Now it falls](https://github.com/gazebosim/gz-physics/pull/1201). Left is before, right is after. I redrew it in MuJoCo so it's easy to see.
+With one of Gazebo's physics engines, if a robot was holding a can and you deleted the robot, the can stayed up in the air. [Now it falls](https://github.com/gazebosim/gz-physics/pull/1201). Left is before, right is after. I remade the scene in MuJoCo so it's easier to see.
 
 <img src="assets/can.gif" width="100%" alt="Two copies of the same scene. The robot disappears. On the left the can stays in the air, on the right it falls onto the table">
 
 These are merged too:
 
-- Wide lenses bend the picture, and Gazebo's newer graphics engine was just ignoring that. Still the biggest one I've done. [gz-rendering](https://github.com/gazebosim/gz-rendering/pull/1471)
+- Wide lenses bend the picture, and Gazebo's newer graphics engine ignored that. This is the biggest fix I've done so far. [gz-rendering](https://github.com/gazebosim/gz-rendering/pull/1471)
 - Two robots loaded from separate files went straight through each other in Newton. [newton](https://github.com/newton-physics/newton/pull/5542)
 - A ROS 2 program wouldn't close. If you hit Ctrl+C before the simulated clock had started, it hung forever. [rclcpp](https://github.com/ros2/rclcpp/pull/3500)
 - A timer could go off once for every clock update if it fell behind. In my test that was 50 times instead of once. [rclpy](https://github.com/ros2/rclpy/pull/1800)
@@ -29,15 +29,15 @@ These are merged too:
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/h_robots_dark.svg"><img src="assets/h_robots_light.svg" height="32" alt="More robots"></picture></h3>
 
-[Swapping a humanoid's hands](https://github.com/sudarshan-sridhar/g1-dex3-to-brainco-handover). I gave a simulated Unitree G1 a different pair of hands and it couldn't pass an object between them any more. It went from 8 out of 50 to 0. Fine-tuning got it to 10, so there's plenty left to do.
+[Swapping a humanoid's hands](https://github.com/sudarshan-sridhar/g1-dex3-to-brainco-handover). I gave a simulated Unitree G1 a different pair of hands and it stopped being able to pass an object from one to the other. It went from 8 out of 50 tries to 0. Fine-tuning got it to 10, so it still fails most of the time.
 
-[Humanoid digital twin](https://github.com/sudarshan-sridhar/Humanoid-Digital-Twin). A 16-joint humanoid and a software copy that moves with it. This one became [an IEEE paper](https://doi.org/10.1109/ICE63309.2025.10983996).
+[Humanoid digital twin](https://github.com/sudarshan-sridhar/Humanoid-Digital-Twin). A 16-joint humanoid and a software copy that moves with it. There's [an IEEE paper](https://doi.org/10.1109/ICE63309.2025.10983996) on it.
 
-[Symbion](https://github.com/sudarshan-sridhar/Symbion). A wheeled robot with an arm and a six-legged one that help each other out. [Video](https://www.youtube.com/watch?v=Jj_WIXGqp1w)
+[Symbion](https://github.com/sudarshan-sridhar/Symbion). A wheeled robot with an arm and a six-legged one that work together. [Video](https://www.youtube.com/watch?v=Jj_WIXGqp1w)
 
 [AURA](https://github.com/sudarshan-sridhar/aura) and [Frankie](https://github.com/sudarshan-sridhar/frankie). A phone app and the robot arm it runs. [Video](https://www.youtube.com/watch?v=Ysg0zD3YTA4)
 
-No robot in this one: [CleanSight](https://github.com/sudarshan-sridhar/cleansight) checks vision models for hidden backdoors, and [you can try it](https://cleansight-vit.netlify.app).
+[CleanSight](https://github.com/sudarshan-sridhar/cleansight). This one has no robot. It checks vision models for hidden backdoors. [Try it](https://cleansight-vit.netlify.app)
 
 <br>
 

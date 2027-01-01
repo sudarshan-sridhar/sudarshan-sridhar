@@ -22,6 +22,7 @@ These are merged too:
 - Two robots loaded from separate files went straight through each other in Newton. [newton](https://github.com/newton-physics/newton/pull/5542)
 - A script for merging robot recordings could wipe one of the files you gave it. [Isaac Lab](https://github.com/isaac-sim/IsaacLab/pull/9976)
 - A ROS 2 program wouldn't close. If you hit Ctrl+C before the simulated clock had started, it hung forever. [rclcpp](https://github.com/ros2/rclcpp/pull/3500)
+- Very large negative times in ROS 2 could flip and come out positive. [rclcpp](https://github.com/ros2/rclcpp/pull/3520)
 - A timer could go off once for every clock update if it fell behind. In my test that was 50 times instead of once. [rclpy](https://github.com/ros2/rclpy/pull/1800)
 - You'd ask a Gazebo camera for BGR images and it would send RGB anyway, so red and blue came out swapped. [gz-sensors](https://github.com/gazebosim/gz-sensors/pull/717)
 - Two ROS 2 Python packages each loaded their own copy of the same libraries, and the program crashed when it closed. [ros-central-registry](https://github.com/openrobotics/ros-central-registry/pull/299)
